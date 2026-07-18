@@ -24,7 +24,14 @@ header{
     padding:20px;
 }
 
+section h3{
+    color:#022b52;
+    margin-bottom:10px;
+}
 
+section p{
+    font-size:16px;
+}
 
 section{
     margin:20px;
