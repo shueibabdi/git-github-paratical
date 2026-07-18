@@ -6,7 +6,7 @@ $name = "Eng Shucyeb";
 $age = 25;
 echo "<br>Age: " . $age;
 $skill = "Full Stack Web Developer";
-
+echo "<br>Bio: " . $name . " is a " . $skill;
 echo "<br>";
 echo $name;
 
