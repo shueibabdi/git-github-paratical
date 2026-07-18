@@ -13,6 +13,7 @@ function sayHello() {
 }
 
 $name = "Eng Shucyeb";
+echo "<br>String Length: " . strlen($name);
 $age = 25;
 echo "<br>Age: " . $age;
 $country = "Somalia";
