@@ -2,6 +2,8 @@
 
 echo "Eng Shuceyb Cabdi";
 
+$langueges = array("HTML", "CSS", "PHP", "JavaScript");
+
 $name = "Eng Shucyeb";
 $age = 25;
 echo "<br>Age: " . $age;
