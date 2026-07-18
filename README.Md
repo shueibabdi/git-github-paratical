@@ -4,4 +4,6 @@ waxaan rajeynaa inaan dhameeyo bootcamp kaan hadii alle idmo.
 
 Waxaan sii wadaa barashada Git iyo GitHub maalin kasta.
 
-waxaan sameyay website iyo mobile apps casri ah
+waxaan sameyay website iyo mobile apps casri ah.
+
+ka hor git & github caqabado badan iheystay oo ka mid tahay maareynta code keyga
