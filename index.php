@@ -24,6 +24,10 @@ echo "<br>Bio: " . $name . " is a " . $skill;
 echo "<br>";
 echo $name;
 
+$x = 10;
+$y = 20;
+echo "<br>Calculation Result: " . ($x + $y);
+
 print($name);
 
 if (isset($name)) {
