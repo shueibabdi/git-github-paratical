@@ -13,3 +13,7 @@ h3{
 button{
     background-color: yellow;
 }
+
+input{
+    padding: 19px;
+}
