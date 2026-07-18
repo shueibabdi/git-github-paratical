@@ -13,3 +13,27 @@ Waxaan bartay sida loo isticmaalo git status, git add, git commit iyo git log , 
 Hadafkaygu waa inaan gaaro 110 commits si aan u sii xoojiyo tababarkayga Git iyo GitHub.
 
 Waxaan sameeyay website iyo applications si aan ugu dabaqo aqoonta aan bartay.
+
+# Git & GitHub Practice Project
+
+## About This Project
+
+This project is created to practice Git and GitHub workflow.
+
+## Skills Practiced
+
+- HTML
+- CSS
+- PHP
+- Git
+- GitHub
+
+## Progress
+
+I completed my Git commit practice and improved my understanding of version control.
+
+## Developer
+
+Shuceyb Cabdi Maxamed
+
+Full Stack Developer in progress 🚀
