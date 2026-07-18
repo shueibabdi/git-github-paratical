@@ -15,6 +15,10 @@ function sayHello() {
 $name = "Eng Shucyeb";
 $age = 25;
 echo "<br>Age: " . $age;
+$country = "Somalia";
+echo "<br>Location: " . $country;
+
+
 $skill = "Full Stack Web Developer";
 echo "<br>Bio: " . $name . " is a " . $skill;
 echo "<br>";
