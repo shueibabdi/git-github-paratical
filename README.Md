@@ -6,4 +6,6 @@ Waxaan sii wadaa barashada Git iyo GitHub maalin kasta.
 
 waxaan sameyay website iyo mobile apps casri ah.
 
-ka hor git & github caqabado badan iheystay oo ka mid tahay maareynta code keyga
+ka hor git & github caqabado badan iheystay oo ka mid tahay maareynta code keyga.
+
+Waxaan bartay sida loo isticmaalo git status, git add, git commit iyo git log , git diff , git log --oneline.
