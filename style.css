@@ -8,6 +8,11 @@ h1{
     text-transform: uppercase;
 }
 
+header{
+    text-align:center;
+    padding:20px;
+}
+
 h2{
     color: aqua;
     color: #fff;
