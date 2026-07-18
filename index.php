@@ -6,7 +6,11 @@ $langueges = array("HTML", "CSS", "PHP", "JavaScript");
 
 foreach ($langueges as $value) {
     echo "<br>langueges: " . $value;
+    
 }
+
+echo "<br>Favorite Language: PHP";
+echo "<br>Experience: Building Web Applications";
 
 function sayHello() {
     echo "<br>Hello from Shuceyb!";
