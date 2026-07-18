@@ -4,6 +4,10 @@ echo "Eng Shuceyb Cabdi";
 
 $langueges = array("HTML", "CSS", "PHP", "JavaScript");
 
+foreach ($langueges as $value) {
+    echo "<br>langueges: " . $value;
+}
+
 $name = "Eng Shucyeb";
 $age = 25;
 echo "<br>Age: " . $age;
