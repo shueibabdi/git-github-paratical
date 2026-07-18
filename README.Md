@@ -1,0 +1,1 @@
+waxaan wadaa ka shaqeynta exercise git and git hub
