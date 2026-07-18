@@ -13,6 +13,12 @@ header{
     padding:20px;
 }
 
+section{
+    margin:20px;
+    padding:15px;
+    border:1px solid #ddd;
+}
+
 h2{
     color: aqua;
     color: #fff;
