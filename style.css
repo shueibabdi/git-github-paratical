@@ -17,3 +17,9 @@ button{
 input{
     padding: 19px;
 }
+
+footer{
+    text-align: center;
+    color: #000;
+    background-color: yellow;
+}
