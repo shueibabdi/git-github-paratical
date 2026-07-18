@@ -5,6 +5,15 @@ echo "Eng Shuceyb Cabdi";
 $email = "shuceyb@example.com";
 echo "<br>Email: " . $email;
 
+
+$tools = array("Git", "GitHub", "VS Code");
+
+echo "<br>Tools I Use:";
+
+foreach($tools as $tool){
+    echo "<br>- " . $tool;
+}
+
 $projects = array(
     "School Management System",
     "Hospital System",
