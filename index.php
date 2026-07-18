@@ -12,4 +12,8 @@ echo $name;
 
 print($name);
 
+if (isset($name)) {
+    echo "<br>User is logged in.";
+}
+
 ?>
