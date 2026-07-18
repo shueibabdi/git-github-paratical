@@ -6,4 +6,6 @@ $name = "Eng Shucyeb";
 
 echo $name;
 
+print($name);
+
 ?>
