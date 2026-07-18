@@ -2,6 +2,9 @@
 
 echo "Eng Shuceyb Cabdi";
 
+$email = "shuceyb@example.com";
+echo "<br>Email: " . $email;
+
 $langueges = array("HTML", "CSS", "PHP", "JavaScript");
 
 foreach ($langueges as $value) {
