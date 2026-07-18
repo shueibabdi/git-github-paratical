@@ -5,6 +5,18 @@ echo "Eng Shuceyb Cabdi";
 $email = "shuceyb@example.com";
 echo "<br>Email: " . $email;
 
+$projects = array(
+    "School Management System",
+    "Hospital System",
+    "Portfolio Website"
+);
+
+echo "<br>My Projects:";
+
+foreach($projects as $project){
+    echo "<br>- " . $project;
+}
+
 $langueges = array("HTML", "CSS", "PHP", "JavaScript");
 
 foreach ($langueges as $value) {
