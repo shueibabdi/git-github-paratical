@@ -8,6 +8,10 @@ foreach ($langueges as $value) {
     echo "<br>langueges: " . $value;
 }
 
+function sayHello() {
+    echo "<br>Hello from Shuceyb!";
+}
+
 $name = "Eng Shucyeb";
 $age = 25;
 echo "<br>Age: " . $age;
