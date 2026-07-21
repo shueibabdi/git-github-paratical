@@ -3,6 +3,48 @@ body {
      font-family: Arial, sans-serif;
 }
 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #012A43;
+}
+
+.logo h2 {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00CC8F;
+}
+
+.btn {
+    background: #00CC8F;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
 h1{
     color: blue;
     text-transform: uppercase;
