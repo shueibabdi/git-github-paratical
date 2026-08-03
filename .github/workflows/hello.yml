@@ -1,0 +1,19 @@
+name: Assinment-2
+
+on: push
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Greet & Count the files
+        env:
+          STUDENT_NAME: ${{ vars.STUDENT_NAME }}
+        run: |
+          COUNT=$(find . -type f -not -path './.git/*' | wc -l)
+          echo "Hello, ${{ env.STUDENT_NAME }}, your files count is $COUNT"
+           
